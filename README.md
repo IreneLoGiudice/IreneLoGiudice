@@ -1,4 +1,4 @@
-<!-- Banner in alto -->
+
 <div align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=header&text=Hi%20there!%20I'm%20Irene%20👋&fontSize=40&fontColor=FFFFFF&fontAlign=50&fontAlignY=40&theme=cobalt" alt="Header banner" />
 </div>
@@ -36,4 +36,4 @@ I'm a **Quantitative Finance** graduate with a Bachelor's degree in **Statistics
 
 ### How to reach me
 
-Connect with me on [LinkedIn](INSERISCI_QUI_IL_TUO_LINK_LINKEDIN)!
+Connect with me on [LinkedIn](https://www.linkedin.com/in/irene-lo-giudice)!
